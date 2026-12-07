@@ -1,0 +1,11 @@
+{
+  "title": "alphabyte.site",
+  "description": "Crie e publique um site para apresentar sua marca, compartilhar informações e conectar-se com seu público online.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
